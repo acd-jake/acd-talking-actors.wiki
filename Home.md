@@ -48,6 +48,8 @@ It is possible to specify a narrative actor in the module settings. This actor c
 
 It is advisable to create an actor exclusively for this purpose and then specify the voice settings for this actor.
 
+## Usage 
+
 ## Extending
 
 The module is not implemented for a specific TTS provider. Rather, it should be possible to use any provider. Therefore, no connection to a provider is implemented in the module itself—instead, there is a separate module (“acd-talking-actors-elevenlabs”) that must be installed separately to provide this connection.
