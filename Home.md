@@ -50,6 +50,20 @@ It is advisable to create an actor exclusively for this purpose and then specify
 
 ## Usage 
 
+### Speech through chat commands
+
+Various chat commands can be used to generate different voice outputs.
+
+Voice output is usually initiated by the command `\talk`, followed by the actual content to be spoken.
+
+The voice used depends on the currently selected token.
+
+If a single token is selected and a voice has been configured for the corresponding actor, this voice is used for the voice output.
+
+If no tokens or multiple tokens are currently selected, the voice of the narrating actor is used (see above)
+
+By adding a parameter in square brackets (e.g., [Matilda]), it is possible to select a voice for the speech output. This voice selection overrides the behavior described above. Note: The parameter must be the ID of one of the voices available in the TTS Connector.
+
 ## Extending
 
 The module is not implemented for a specific TTS provider. Rather, it should be possible to use any provider. Therefore, no connection to a provider is implemented in the module itself—instead, there is a separate module (“acd-talking-actors-elevenlabs”) that must be installed separately to provide this connection.
