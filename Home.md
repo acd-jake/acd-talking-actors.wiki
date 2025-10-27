@@ -18,9 +18,9 @@
 1. Install directly through Foundry's module manager or manually using this manifest URL: https://github.com/acd-jake/acd-talking-actors/releases/latest/download/module.json
 2. Enable the module in your FoundryVTT game settings.
 
-## Usage
+## Configuration
 
-## Module Settings
+### Module Settings
 
 Use the settings UI in FoundryVTT to configure the base module and the TTS connector. The settings for the base module are:
 
