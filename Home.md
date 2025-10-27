@@ -28,7 +28,7 @@ In addition to the voice itself, additional settings for speech behavior can als
 
 The UI and the setting options are provided by the TTS Connector and are described in more detail there.
 
-## Configuration of a voice for a narrator
+### Configuration of a voice for a narrator
 
 It is possible to specify a narrative actor in the module settings. This actor can serve as a narrator if voice output is not to be provided for a specific actor. This voice can then be used to narrate descriptions of locations or flashbacks, for example.
 
