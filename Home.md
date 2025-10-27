@@ -34,10 +34,19 @@ It is possible to specify a narrative actor in the module settings. This actor c
 
 It is advisable to create an actor exclusively for this purpose and then specify the voice settings for this actor.
 
-## Configuration
+## Module Settings
 
-- Use the settings UI in FoundryVTT to configure TTS providers and voice options.
-- For advanced customization, modify scripts in the `scripts/` directory.
+Use the settings UI in FoundryVTT to configure the base module and the TTS connector. The settings for the base module are:
+
+- Log Level: The module writes log messages at different levels of detail. This setting determines the level of detail logged.
+- Show notifications: This setting determines whether log messages of the Error or Warning level are also displayed as UI notifications.
+- Allow Users: This setting determines whether players also have access to the module.
+- Narrating Actor (ID): The ID of the narrating actor. See below for more information.
+- Enable Context Menu On Selected Text: This setting determines whether right-clicking on journal entries displays a context menu that allows you to read aloud text passages selected with the mouse. See below for more information.
+- Post spoken text to chat: This setting determines whether the spoken text should be written in the chat (and possibly displayed as a speech bubble above the actor's token).
+- Automatically read aloud In-Character chat messages: This setting determines whether chat messages written in-character using the /ic command should be automatically read aloud (and possibly displayed as a speech bubble above the actor's token).
+
+The Settings for the TTS connector are provided by the TTS Connector and are described in more detail there.
 
 ## Extending
 
