@@ -20,20 +20,6 @@
 
 ## Usage
 
-### Configuration of voices for actors
-
-The UI for configuring an actor's voice can be opened via a button in the title bar of the actor sheet.
-
-In addition to the voice itself, additional settings for speech behavior can also be made here.
-
-The UI and the setting options are provided by the TTS Connector and are described in more detail there.
-
-### Configuration of a voice for a narrator
-
-It is possible to specify a narrative actor in the module settings. This actor can serve as a narrator if voice output is not to be provided for a specific actor. This voice can then be used to narrate descriptions of locations or flashbacks, for example.
-
-It is advisable to create an actor exclusively for this purpose and then specify the voice settings for this actor.
-
 ## Module Settings
 
 Use the settings UI in FoundryVTT to configure the base module and the TTS connector. The settings for the base module are:
@@ -47,6 +33,20 @@ Use the settings UI in FoundryVTT to configure the base module and the TTS conne
 - Automatically read aloud In-Character chat messages: This setting determines whether chat messages written in-character using the /ic command should be automatically read aloud (and possibly displayed as a speech bubble above the actor's token).
 
 The Settings for the TTS connector are provided by the TTS Connector and are described in more detail there.
+
+### Configuration of voices for actors
+
+The UI for configuring an actor's voice can be opened via a button in the title bar of the actor sheet.
+
+In addition to the voice itself, additional settings for speech behavior can also be made here.
+
+The UI and the setting options are provided by the TTS Connector and are described in more detail there.
+
+### Configuration of a voice for a narrator
+
+It is possible to specify a narrative actor in the module settings. This actor can serve as a narrator if voice output is not to be provided for a specific actor. This voice can then be used to narrate descriptions of locations or flashbacks, for example.
+
+It is advisable to create an actor exclusively for this purpose and then specify the voice settings for this actor.
 
 ## Extending
 
