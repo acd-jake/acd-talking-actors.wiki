@@ -120,6 +120,25 @@ After saving the entry, the passage to be read aloud is highlighted and can be r
 
 <img width="621" height="73" alt="image" src="https://github.com/user-attachments/assets/db3329bf-adbd-403c-96bd-8afa74e2f1d4" />
 
+The voice of the currently selected token or the narrating actor is used (similar to the chat command `/talk`).
+
+An actor can be specified as an additional parameter for the enricher. The text will then be read aloud in character for this actor.
+To use this feature, specify the enricher as follows:
+```
+@ReadAloud [Jessie Walker]{text to be read aloud}
+```
+<img width="619" height="73" alt="image" src="https://github.com/user-attachments/assets/8f47945e-1dff-4ad8-8a25-e91f47723c02" />
+
+The @Narrate enricher is available to have the text read aloud by the narrator's voice.
+
+Example:
+```
+@Narrate {This is a small patch of sand along the shore of the Great Sea.}
+```
+<img width="624" height="69" alt="image" src="https://github.com/user-attachments/assets/a4379427-8ac7-40af-afcf-4e2c022d5e22" />
+
+Please note that for all enrichers, the text to be read aloud must be a single paragraph.
+
 ## Extending
 
 The module is not implemented for a specific TTS provider. Rather, it should be possible to use any provider. Therefore, no connection to a provider is implemented in the module itself—instead, there is a separate module (“acd-talking-actors-elevenlabs”) that must be installed separately to provide this connection.
