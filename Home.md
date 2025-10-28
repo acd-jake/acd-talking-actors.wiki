@@ -141,7 +141,7 @@ Please note that for all enrichers, the text to be read aloud must be a single p
 
 #### Have passages read aloud by selecting them with the mouse
 
-#### Dynamic voice output via the Token HUD
+### Dynamic voice output via the Token HUD
 
 ## Extending
 
