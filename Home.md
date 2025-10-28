@@ -50,7 +50,7 @@ It is advisable to create an actor exclusively for this purpose and then specify
 
 ## Usage 
 
-### Speech through chat commands
+### Voice output via chat commands
 
 Various chat commands can be used to generate different voice outputs.
 
@@ -95,6 +95,30 @@ This allows descriptions of locations or events to be spoken at any time.
 
 Example:
 /narrate Suddenly, you hear a loud crack and the ground beneath your feet gives way.
+
+### Voice output via journal entries
+
+There are two ways to have text in journal entries read aloud.
+
+The first allows you to mark text passages in the journal as text areas to be read aloud while writing the entry.
+
+The second option is to select text in the journal during a session with the mouse and then have it read aloud using the context menu.
+
+The two methods are described below.
+
+#### Predefined passages to read aloud
+
+The Talking Actors module provides various text enrichers that can be inserted directly into the text of a journal entry.
+
+To do this, simply place the text to be read aloud in curly brackets and precede it with the @ReadAloud command.
+
+Example:
+```
+@ReadAloud{This is a small patch of sand along the shore of the Great Sea.}
+```
+After saving the entry, the passage to be read aloud is highlighted and can be read aloud by clicking on the speech bubble to the right above the text.
+
+<img width="621" height="73" alt="image" src="https://github.com/user-attachments/assets/db3329bf-adbd-403c-96bd-8afa74e2f1d4" />
 
 ## Extending
 
