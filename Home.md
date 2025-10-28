@@ -54,6 +54,8 @@ It is advisable to create an actor exclusively for this purpose and then specify
 
 Various chat commands can be used to generate different voice outputs.
 
+#### /talk
+
 Voice output is usually initiated by the command `\talk`, followed by the actual content to be spoken.
 
 The voice used depends on the currently selected token.
@@ -65,6 +67,34 @@ If no tokens or multiple tokens are currently selected, the voice of the narrati
 By adding a parameter in square brackets (e.g., `\talk [Matilda]`), it is possible to select a voice for the speech output. This voice selection overrides the behavior described above. Note: The parameter must be the ID of one of the voices available in the TTS Connector.
 
 By appending a parameter enclosed in curly brackets (e.g., `\talk {Jessie Walkers}` or `\talk {{HECv7W7ivU39YOyW}`), you can select an actor for the voice output. This selection can be made either by the name or the ID of the actor and is overridden by the parameter for selecting a voice (see above) if this is also specified.
+
+Examples
+```
+/talk Today is a good day.
+/talk [Matilda] Hi, my Name is Sophie.
+/talk {Jessie Walkers} Nice to meet you.
+```
+
+#### /talk-s
+
+The `/talk-s` command behaves exactly like the `/talk command`, with one exception. This exception is that the spoken text is not output in the chat (regardless of the selection made in the module settings).
+
+This is useful, for example, to play snippets of conversations that are overheard without seeing the speakers.
+
+Example:
+```
+/talk-s {Jessie Walkers} We'll meet at midnight down at the pier.
+```
+#### /narrate
+
+*New in version 1.0*
+
+The /narrate command allows text to be spoken by the narrator's voice, even if another actor's token is currently selected.
+
+This allows descriptions of locations or events to be spoken at any time.
+
+Example:
+/narrate Suddenly, you hear a loud crack and the ground beneath your feet gives way.
 
 ## Extending
 
