@@ -64,6 +64,8 @@ If no tokens or multiple tokens are currently selected, the voice of the narrati
 
 By adding a parameter in square brackets (e.g., `\talk [Matilda]`), it is possible to select a voice for the speech output. This voice selection overrides the behavior described above. Note: The parameter must be the ID of one of the voices available in the TTS Connector.
 
+By appending a parameter enclosed in curly brackets (e.g., `\talk {Jessie Walkers}` or `\talk {{HECv7W7ivU39YOyW}`), you can select an actor for the voice output. This selection can be made either by the name or the ID of the actor and is overridden by the parameter for selecting a voice (see above) if this is also specified.
+
 ## Extending
 
 The module is not implemented for a specific TTS provider. Rather, it should be possible to use any provider. Therefore, no connection to a provider is implemented in the module itself—instead, there is a separate module (“acd-talking-actors-elevenlabs”) that must be installed separately to provide this connection.
