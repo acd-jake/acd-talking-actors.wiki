@@ -141,6 +141,8 @@ Please note that for all enrichers, the text to be read aloud must be a single p
 
 #### Have passages read aloud by selecting them with the mouse
 
+#### Dynamic voice output via the Token HUD
+
 ## Extending
 
 The module is not implemented for a specific TTS provider. Rather, it should be possible to use any provider. Therefore, no connection to a provider is implemented in the module itself—instead, there is a separate module (“acd-talking-actors-elevenlabs”) that must be installed separately to provide this connection.
