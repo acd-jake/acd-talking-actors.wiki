@@ -50,6 +50,18 @@ It is advisable to create an actor exclusively for this purpose and then specify
 
 ## Usage 
 
+### Enabling and Disabling Voice output
+
+*New in Version 1.0*
+
+It is possible to turn voice output on or off using a “mute” button in the sound tools.
+
+When it is turned off, the corresponding functions in journals, token HUD, or chat are still available. However, voice generation and output are prevented.
+
+This button is only visible to the game master.
+
+<img width="196" height="44" alt="image" src="https://github.com/user-attachments/assets/077327f5-6e6e-4f29-adfd-f03aa37fda24" />
+
 ### Voice output via chat commands
 
 Various chat commands can be used to generate different voice outputs.
@@ -141,7 +153,19 @@ Please note that for all enrichers, the text to be read aloud must be a single p
 
 #### Have passages read aloud by selecting them with the mouse
 
-### Dynamic voice output via the Token HUD
+If the corresponding option has been activated in the module settings, it is possible to have selected text passages read aloud when displaying a journal entry.
+
+To do this, simply select the relevant passage with the mouse and then open the corresponding context menu by right-clicking.
+
+<img width="572" height="184" alt="image" src="https://github.com/user-attachments/assets/f3664f14-cd7c-4bc6-a16b-9aa766dda9ec" />
+
+There are now several options for reading the text aloud:
+1. Read Aloud (Narrator): Reads the passage aloud with the narrator's voice and also displays the text in the chat.
+2. Read Aloud (Narrator) Without Chat Message: Reads the passage aloud with the narrator's voice, but does not display the text in the chat.
+3. Read Aloud (Actor): Reads the passage aloud with the voice of the selected actor and also displays the text in the chat.
+4. Read Aloud (Narrator) Without Chat Message: Reads the passage aloud with the voice of the selected actor, but does not display the text in the chat.
+
+### Voice output via the Token HUD
 
 ## Extending
 
