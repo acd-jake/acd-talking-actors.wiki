@@ -106,7 +106,9 @@ The /narrate command allows text to be spoken by the narrator's voice, even if a
 This allows descriptions of locations or events to be spoken at any time.
 
 Example:
+```
 /narrate Suddenly, you hear a loud crack and the ground beneath your feet gives way.
+```
 
 ### Voice output via journal entries
 
@@ -151,7 +153,7 @@ Example:
 
 Please note that for all enrichers, the text to be read aloud must be a single paragraph.
 
-#### Have passages read aloud by selecting them with the mouse
+#### Have dynamic text passages read aloud when viewing a journal
 
 If the corresponding option has been activated in the module settings, it is possible to have selected text passages read aloud when displaying a journal entry.
 
@@ -166,6 +168,20 @@ There are now several options for reading the text aloud:
 4. Read Aloud (Narrator) Without Chat Message: Reads the passage aloud with the voice of the selected actor, but does not display the text in the chat.
 
 ### Voice output via the Token HUD
+
+The HUD displayed for a token contains a button for dynamic reading aloud.
+
+<img width="217" height="210" alt="image" src="https://github.com/user-attachments/assets/64c55656-c435-4a24-aacc-5e6dc48bf457" />
+
+Clicking this button opens the UI for dynamic reading aloud.
+
+<img width="405" height="341" alt="image" src="https://github.com/user-attachments/assets/1cc238e7-d15b-4661-8f7e-2566870abc54" />
+
+Here, you can enter the text to be read aloud and specify whose voice (narrator or selected actor) should be used for the voice output.
+
+In addition, you can use the corresponding buttons to select whether the text to be read aloud should also be written in the chat.
+
+
 
 ## Extending
 
