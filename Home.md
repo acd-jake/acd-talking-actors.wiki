@@ -169,6 +169,25 @@ There are now several options for reading the text aloud:
 3. Read Aloud (Actor): Reads the passage aloud with the voice of the selected actor and also displays the text in the chat.
 4. Read Aloud (Narrator) Without Chat Message: Reads the passage aloud with the voice of the selected actor, but does not display the text in the chat.
 
+#### Read Aloud Passages Using a Macro
+
+Create a script macro with the following content:
+```
+/* 
+This macro sends the contents of the next journal element (paragraph, blockquote, etc.) to the chat as a talk command. It is possible to select a specific voice or actor to speak the text by prefixing the text with the appropriate information.
+
+Select voice (with square brackets]:
+   "[voiceid] ...."
+
+Select actor (with curled brackets):
+   "{actor name} ...." or "{actorid} ..."
+*/
+
+const text = event.target.closest("P").nextElementSibling.innerText;
+
+ui.chat.processMessage(`/talk ${text}`);
+```
+
 ### Voice output via the Token HUD
 
 The HUD displayed for a token contains a button for dynamic reading aloud.
