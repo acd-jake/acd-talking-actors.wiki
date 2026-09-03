@@ -45,6 +45,14 @@ In addition to the voice itself, additional settings for speech behavior can als
 
 The UI and the setting options are provided by the TTS Connector and are described in more detail there.
 
+> *New in version 1.1.0*
+>
+> Now tokens that are not linked to an actor are supported.
+> If a token is linked to an actor, the voice settings are stored in the actor’s data and are available in every scene in which the actor possesses a token. 
+> If a token is not linked to an actor, the voice settings are stored in the token’s data. This allows you to set a unique voice for each token—for example, a different one for each goblin.
+> If the token is subsequently linked to an actor, the actor's voice settings override those stored in the token itself until the link is removed.
+
+
 ### Configuration of a voice for a narrator
 
 It is possible to specify a narrative actor in the module settings. This actor can serve as a narrator if voice output is not to be provided for a specific actor. This voice can then be used to narrate descriptions of locations or flashbacks, for example.
